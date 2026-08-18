@@ -152,7 +152,7 @@ const Service = () => {
             <div className="timeline-item flex-item-layout">
               <div className="timeline-logo-frame">
                 <img 
-                  src="https://www.centennialcollege.ca/favicon.ico" 
+                  src="https://yt3.googleusercontent.com/ytc/AIdro_k_AhS-CZ8oH7hLI49pROZ3yWYRF-nHlgszKWRwhQd4E-E=s160-c-k-c0x00ffffff-no-rj" 
                   alt="Centennial College Logo" 
                   onError={(e) => { e.target.style.display = 'none'; }}
                 />
@@ -165,7 +165,7 @@ const Service = () => {
             <div className="timeline-item flex-item-layout">
               <div className="timeline-logo-frame">
                 <img 
-                  src="https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/301693471_553323893460218_2031362288853757332_n.jpg?stp=dst-jpg_tt6&cstp=mx750x750&ctp=s750x750&_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=ePdWiw8PvUoQ7kNvwH3WQ-e&_nc_oc=AdpobikMTSDiK_mm7a9BksFxYOJk6-Wz923OcKzoPOjcEVGkS1hp-iMHtIbKsJrbTo4&_nc_zt=23&_nc_ht=scontent-mia3-1.xx&_nc_gid=8zjzdn2VjCEkwyHW47XfLw&_nc_ss=7b289&oh=00_AQD5YuIS_G9sxH8VHmhyvmHnVfE7ueG0vIIXI-s5H7Zhpw&oe=6A537E78" 
+                  src="https://yt3.googleusercontent.com/FZtVeGyb8p8jxcIaoOXYbNm8e0RMQomXYyEZxgrD37KlL2ibtuHgmzpkzq_16ztr5rhGy8SdL_w=s160-c-k-c0x00ffffff-no-rj" 
                   alt="Yonsai IT" 
                   onError={(e) => { e.target.style.display = 'none'; }}
                 />
@@ -192,7 +192,7 @@ const Service = () => {
             <div className="timeline-item flex-item-layout">
               <div className="timeline-logo-frame">
                 <img 
-                  src="https://media.licdn.com/dms/image/v2/C560BAQEBHmLqqwtxMw/company-logo_200_200/company-logo_200_200/0/1632410171300/deaf_ai_logo?e=1785369600&v=beta&t=mGPsnnGwjwM2L-raoq_vn7sJmCChh-WUBXQ6XbESyDk" 
+                  src="https://www.deaf-ai.com/wp-content/uploads/2022/07/deaf-ai-logo.png" 
                   alt="DeafAI" 
                   onError={(e) => { e.target.style.display = 'none'; }}
                 />
