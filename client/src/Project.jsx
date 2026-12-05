@@ -99,8 +99,34 @@ const Project = () => {
           </div>
 
           <p className="shadowed-description">
-            <b>Solo project</b> - Also my current project that I'm ping ponging to,
-            File Cacher for multi-purpose realtime unpacking.
+            <b>Solo project</b> - Project developed alongside P2nd Game Engine. A simple file caching and compressing tool, now expanded for general purpose.
+          </p>
+        </div>
+      </a>
+
+            <a 
+        href="https://github.com/PoliticalCirno/P2AssetCacher" 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        className="project-item-row full-span clickable-row"
+      >
+        <div className="project-image-wrapper banner-frame">
+          <img src={logoCacher} alt="P2AssetCacher" className="gradient-fade-img" />
+        </div>
+        <div className="project-text-content">
+          <h3 className="shadowed-title">
+            BevyNeural <span className="link-indicator-icon">↗</span>
+          </h3>
+          
+          <div className="project-tech-row">
+            <div className="tech-badge">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" />
+              <span>C#</span>
+            </div>
+          </div>
+
+          <p className="shadowed-description">
+            <b>Solo project</b> - Neural network trainning agent tailored specifically for Edge based SLAM Ai.
           </p>
         </div>
       </a>
