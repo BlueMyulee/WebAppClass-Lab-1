@@ -27,7 +27,7 @@ function Aboutme() {
                 <div className="resume-action-section">
                     <span className="resume-label-hint">Curriculum Vitae</span>
                     <a 
-                        href="https://drive.google.com/file/d/1qFQp6aYWRV11be6iy9fzSgzQyr2KIphL/view?usp=sharing" 
+                        href="https://drive.google.com/file/d/1dQXTEUA3TNsL_0rWfQ3-PonNcT051NHK/view?usp=sharing" 
                         target="_blank" 
                         rel="noopener noreferrer" 
                         className="resume-download-capsule"
